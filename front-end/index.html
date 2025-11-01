@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Nossos Produtos</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <a href="#">TechStore</a>
+        </div>
+        <nav class="nav-links">
+            <a href="#produtos">Produtos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section id="produtos" class="produtos-container">
+        <h1 class="titulo-secao">Nossos Produtos</h1>
+        
+        <div class="produtos-grid" id="produtos-grid">
+        </div>
+    </section>
+
+    <section id="contato" class="inscricao-container">
+        <h2>Recebe nossas ofertas!</h2>
+        
+        <form id="form-inscricao" class="form-inscricao">
+            <input 
+                type="email" 
+                id="email-inscrito" 
+                placeholder="Informe seu e-mail" 
+                required
+            >
+            <button type="submit" class="btn-inscrever">
+                Inscrever
+            </button>
+        </form>
+        
+        <p id="mensagem-status"></p>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html> 
